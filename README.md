@@ -1,25 +1,38 @@
 # Low Deep
-This is the first time, by the way! My game, Low Deep, is a 2D Metroidvania that is still in its early stages, but I’ve added World 8! It’s free to play for now, too!
 
-World 1-8 takes about 2 hours or more to complete, but it may take longer if you spend more time fighting the bosses. The bosses are Ashling, the Bone Warden, the Hive Queen, the Cinder Dragon, the Big Troll, Dragula, Queen Spider Web, 2 Hive Queen’s, and Gargoyle.
+**Lowdeep** is a 2D pixel-art action-platformer in its early stages, the explore-and-unlock kind (a "Metroidvania"). You play a small traveller with a lantern, going deeper and deeper underground through **nine worlds** stacked one below the other.
 
-I just finished Dragula, and now I’m moving on to another boss, Queen Spider Web. We’ll see what the next boss is soon!
+**What you do**
+- **Explore** rooms full of ladders, ledges, spikes, lava and hidden walls you can break open.
+- **Fight** with a sword and a shield. You can strike up and down, and raising the shield just before a hit is a parry. Enemies drop **souls**, which you spend like money.
+- **Find relics** that give you new moves:
+  - Moth Wings: double jump
+  - Ember Dash: a quick dash
+  - Root Grip: slide down walls and jump off them
+  - Raven Plume: a third jump, in the last world only
+- **Collect heartshards** to open the sealed door in each world.
+- **Rest at lanterns** to save, heal fully and bring the enemies back.
+- **Shop** with merchants for potions, stronger swords, extra hearts and the Barrier Shield.
+- **If you die**, a ghost keeps your souls. Strike it 3 times to get them back.
 
-I have a hard time playing because I can only use one hand, but I’m still able to do it! I’m proud of what I’ve accomplished!
+**The twist:** each time you fall into a new world, you lose your relics and have to find them again, and they're hidden better each time.
 
-I just added Abilities, Bosses, HP and more.
+**The worlds and bosses**
 
-Abilities:
-* Dash
-* Grip
-* Wings
+| World | Name | Boss |
+|---|---|---|
+| 1 | Upper Roots | Ashling |
+| 2 | The Hollow Below | The Bone Warden and the Hive Queen |
+| 3 | The Cinder Deep | The Cinder Dragon |
+| 4 | The Sunken Abyss | The Big Troll |
+| 5 | Dragula's Keep | Dragula |
+| 6 | The Silk Depths | The Queen Spider Web |
+| 7 | The Golden Hive | The Twin Queens |
+| 8 | The Stone Cathedral | The Gargoyle |
+| 9 | The Black Deep | The Big Giant (final boss) |
 
-List of Worlds and floors:
-* World 1: Rooms 1-12
-* World 2: Rooms 1-10
-* World 3: Rooms 1-10
-* World 4: Rooms 1-16
-* World 5: Rooms 1-18
-* World 6: Rooms 1-20
-* World 7: Rooms 1-22
-* World 8: Rooms 1-26
+Every boss has two phases: at half health it gets angrier and gains new attacks. You can rematch a beaten boss at its lantern, but you get no souls for winning again.
+
+**The goal:** reach the bottom of the Black Deep, defeat the Big Giant, and see "You conquered all nine worlds."
+
+The game also has changeable keyboard and gamepad controls, music for each world and boss, a map that marks merchants and bosses, and Audio Assist (F2) for blind players.
