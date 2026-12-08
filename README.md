@@ -1,6 +1,6 @@
 # Low Deep
 
-**Lowdeep** is a 2D pixel-art action-platformer in its early stages, the explore-and-unlock kind (a "Metroidvania"). You play a small traveller with a lantern, going deeper and deeper underground through **nine worlds** stacked one below the other.
+**Low Deep** is a 2D pixel-art action-platformer in its early stages, the explore-and-unlock kind (a "Metroidvania"). You play a small traveller with a lantern, going deeper and deeper underground through **nine worlds** stacked one below the other.
 
 **What you do**
 - **Explore** rooms full of ladders, ledges, spikes, lava and hidden walls you can break open.
