@@ -76,6 +76,13 @@ The game also has changeable keyboard and gamepad controls, music for each world
 
 ---
 
+| | Before | Now |
+|---|---|---|
+| Normal shot | 0.5 s, about 60 px | **0.8 s**, about 96 px (6 tiles) |
+| With Far Shot (World 8) | 6 s, the whole room | **2.3 s**, about 276 px, just over half a room |
+
+---
+
 - Add sounds when enemies hit the player:
 
 | What happens | Sound |
