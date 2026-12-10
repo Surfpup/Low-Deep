@@ -39,6 +39,43 @@ The game also has changeable keyboard and gamepad controls, music for each world
 
 ---
 
+| | Keyboard | Controller | Touch |
+|---|---|---|---|
+| Shoot (1 Mana) | F or K | RT | SHOOT |
+| Lock on / next target / off | R | R3 | LOCK |
+| Drink a potion | Q | RB | potion button |
+| Switch the potion between hearts and Mana | hold ↓ + Q | hold down + RB | tap the ⇄ chip |
+
+**Mana**
+- You start with 5. It shows as blue diamonds to the right of your hearts.
+- It doesn't come back on its own. Potions, resting at a lantern, respawning and beating a boss refill it.
+- Every boss that gives +1 max heart now also gives +1 max Mana, so beating all of them brings you to 12. The Gargoyle and the Big Giant don't add any.
+
+**Shooting**
+- A shot does the same damage as one sword swing, to enemies and bosses alike.
+- It flies for 3 seconds (about 70% of a room) and stops when it hits a wall.
+- With 0 Mana nothing fires: you get a "No Mana" message and use your sword instead.
+
+**Lock-on**
+- The first press picks the nearest enemy or boss and puts a blue reticle around it. Each press after that moves to the next target, and after the last one it turns off.
+- Locked shots curve toward the target, even one above you.
+
+**Potions**
+- It's still one potion in the same bag of 10, on the same button.
+- The switch picks what the next drink restores: 3 hearts or 3 Mana. The button shows ♥ or ✦ so you can see which.
+- Flipping the switch doesn't use a potion, and the game remembers your setting.
+
+**Shops**
+- **World 7:** new +5 Mana Potion for 4500 souls (key 3 / RB). After it, a Mana drink restores 5.
+- **World 8:** the 3 Heart Refill is gone. In its place is Far Shot for 5000 souls (key 1 / X), which makes shots fly 6 seconds, across the whole room.
+
+**Choices I made myself:**
+- **Keys and controller buttons:** F/K and R on the keyboard, and RT on the controller. All of them can be changed in Controls.
+- **+5 Mana Potion price:** 4500 souls, matching the +5 Health Potion.
+- **Secret walls:** shots can't break them, so you still need the sword for those.
+
+---
+
 - Add sounds when enemies hit the player:
 
 | What happens | Sound |
