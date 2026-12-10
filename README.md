@@ -36,3 +36,60 @@ Every boss has two phases: at half health it gets angrier and gains new attacks.
 **The goal:** reach the bottom of the Black Deep, defeat the Big Giant, and see "You conquered all nine worlds."
 
 The game also has changeable keyboard and gamepad controls, music for each world and boss, a map that marks merchants and bosses, and Audio Assist (F2) for blind players.
+
+---
+
+- Add sounds when enemies hit the player:
+
+| What happens | Sound |
+|---|---|
+| An enemy hits you (1 heart) | a low thud |
+| A heavy hit worth 2 hearts, like the Big Giant's stomp | a deeper, louder crunch |
+| Your shield blocks the hit | a metal clang |
+| You parry (shield raised just in time) | a bright ring |
+| The Barrier Shield stops the hit | a quick sparkle of three notes |
+
+Every enemy and boss attack makes these sounds, including arrows, fireballs, poison bottles and shockwaves. Spikes, lava and falls stay silent, since they aren't enemies.
+
+**Turning them on or off:** there's a new **Sounds: On** button next to Music, or press **N**. The game remembers your choice. Sounds and music are separate, so you can play with sounds but no music, or the other way round. N can't be assigned to a move in the controls screen, the same as M.
+
+---
+
+- Add sounds when the player hits enemies:
+
+| What your sword hits | Sound |
+|---|---|
+| A creature | a sharp swish |
+| The hit that kills a creature | a swish with a soft pop |
+| A shield or armour that blocks your sword (Skeleton Warriors and Soldiers from the front, the steel creatures, the Steel Bear, the Bone Warden) | a short metal clink, so you know to hit from behind or above |
+| A boss | a heavier swish with a low thump |
+| The blow that brings a boss to 0 HP | a big boom |
+| Stone | a dull tap |
+| A hidden wall breaking open | a gravel rumble |
+
+Swinging at empty air makes no sound.
+
+Hidden walls stay secret: they make the same tap as plain rock until the hit that breaks them, so the silent walls in World 9 still give no clue.
+
+These sounds use the same **Sounds** button and **N** key as the sounds for enemies hitting you, so one switch turns all sound effects on or off, separately from the music.
+
+---
+
+- Can I add Audio Assist on enemies speak through dialogue before attacking?
+
+**What you hear:** the side, the creature's name and its line, in its own voice pitch. For example:
+- "Left! Goblin: Stab you!"
+- "Right! Bear: Grrraah!"
+- "Above! Wasp: Bzzzt!"
+- "Left! Steel Bear: Grrrooar!"
+
+All 42 kinds of creature have their own line. Big ones speak deeper, goblins and imps squeak, and the Steel Bear is the deepest of all. Some creatures, such as slimes, worms, zombies and bees, have a line but never say it, because they hurt you by touch and have no wind-up.
+
+**How it works:**
+- **When:** each creature speaks once, as it starts a wind-up: raising a sword, crouching to pounce, drawing a bow, starting a spell. In a test with a real Large Leopard, the cry came about a quarter of a second before the hit landed. How much warning you get depends on the creature.
+- **Interrupting:** a cry cuts off whatever is being read so it comes in time.
+- **Several at once:** if a few creatures attack together, only the nearest one speaks. There's at most one cry every 0.7 seconds, so the lines don't pile up.
+- **Boss warnings:** a cry never talks over one; "Stomp! Move!" and the rest always come through.
+- **Nothing on screen changes,** and nothing is spoken when Audio Assist is off.
+
+I also turned down the boss-defeat boom from the previous update a little. One of its tests failed now and then because the boom sometimes peaked just over the volume limit.
