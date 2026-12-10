@@ -75,6 +75,41 @@ These sounds use the same **Sounds** button and **N** key as the sounds for enem
 
 ---
 
+Low Deep now has an Audio Assist mode, so a blind or low-vision player can play by ear.
+
+**Turning it on:** press **F2**, or the **Audio Assist** button at the top (a screen reader can reach it with Tab). The game says "Audio Assist on" and the setting is remembered. It's off by default, so nothing changes for sighted players.
+
+**What it says out loud** (using the computer's built-in voice):
+- room names as you enter
+- every message, such as pickups, heartshards, relics and locked doors
+- character dialogue, line by line
+- "Hit. 4 hearts left." when you're hurt, and "Blocked" or "Parry"
+- the merchant's wares and prices, and rematch questions
+- the death and win screens
+- **F3** reads where you are: the room, your hearts, souls and potions, heartshards found, which ways you can exit, and whether a lantern or merchant is there.
+
+**Warning sounds** (from the left or right speaker depending on where the thing is; headphones help):
+
+| Sound | Meaning |
+|---|---|
+| Low tick | an enemy or boss nearby; it ticks faster as it gets closer |
+| Buzz | spikes, lava or an armed spike trap ahead |
+| Two falling notes | a drop ahead |
+| Dull thud | you walked into a wall |
+| Bright chime | an item, lantern or merchant nearby |
+| Soft click | a ladder you can climb |
+
+**Boss warnings:**
+- **Big Giant:** a rising tone toward where his foot will land and "Stomp! Move!", then "Fury! Jump the shockwaves" with a click for each shockwave coming at you.
+- **Gargoyle:** "Dive!"
+- **Ashling:** "Leap!"
+
+The 3 invisible heartshards and the hidden walls give no sound, so they stay secret for everyone.
+
+The game picture is now hidden from screen readers so they don't get stuck on it. When Audio Assist is on, the screen reader also stops reading the pop-up messages, so you don't hear each one twice.
+
+---
+
 - Can I add Audio Assist on enemies speak through dialogue before attacking?
 
 **What you hear:** the side, the creature's name and its line, in its own voice pitch. For example:
